@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi 👋 I'm Somya Raghuwanshi
 
-<!--
-**raghuwanshisomya2-hash/raghuwanshisomya2-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final Year B.Tech Student  
+📡 Electronics & Communication Engineering  
+🏫 Jabalpur Engineering College  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💻 About Me
+I am a final-year Electronics & Communication Engineering student with a strong interest in programming and problem-solving.  
+I enjoy building Python-based applications and exploring how software can be integrated with electronics and communication systems.
+
+---
+
+## 🛠️ Technical Skills
+- Python (Core)
+- Data Structures (Lists, Dictionaries)
+- File Handling
+- Git & GitHub
+- Basics of Digital Electronics & Communication Systems
+
+---
+
+## 📌 Projects
+- **Student Result Management System (Python)**  
+  Developed a Python-based application to manage student records, calculate total marks, percentage, and grades using core programming concepts.  
+  🔗 https://github.com/raghuwanshisomya2-hash/student-result-management
+
+---
+
+## 🎯 Current Focus
+- Strengthening Python programming skills
+- Building ECE + Software integrated projects
+- Preparing for placements and internship opportunities
+
+---
+
+⭐ *Consistently learning, building, and improving*
